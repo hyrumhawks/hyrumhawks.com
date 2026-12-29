@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Hyrum W. Hawks</title>
-<meta name="claude:search" content="Author website for novelist Hyrum W. Hawks. Shows two novels, The Persian Asteroid and The Valley of Death, with covers, blurbs, reader reviews, buy and review links, and an author bio. The page descends from deep blue space to a desert at dusk.">
+<meta name="claude:search" content="Author website for novelist Hyrum W. Hawks. Shows two novels, The Persian Asteroid and The Valley of Death, and the upcoming series In the Potter’s Hand, and short stories in the Rising Wonder anthologies, with covers, blurbs, reader reviews, buy and review links, and an author bio. The page descends from deep blue space to a desert and Wyoming mountains.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Novels by Hyrum W. Hawks: The Persian Asteroid and The Valley of Death.">
 <meta property="og:title" content="Hyrum W. Hawks">
@@ -42,21 +42,27 @@ nav a:first-child{margin-right:auto;font-family:Philosopher,Georgia,serif;font-w
 .quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,64px);padding-block:10px 60px}
 blockquote{margin:0}blockquote p{font-size:19px}cite{font-style:normal;font-weight:700}
 .land{display:block;width:100%;height:clamp(150px,24vw,340px)}
-#about{background:var(--sand);color:#24120b}
+#upcoming{background:var(--sand);color:#24120b}
+.next{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,84px);padding-block:40px 50px}
+.next p{font-size:20px}.next .lead{font-weight:700;margin-bottom:8px}h3{font:700 clamp(27px,3vw,36px)/1.1 Philosopher,Georgia,serif;margin:0 0 14px}
+.tales{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,52px);padding-block:14px 50px}
+.tales>div{display:grid;grid-template-rows:subgrid;grid-row:span 3;gap:0;justify-items:start}.tales h3{font-size:27px}.tales p{margin-bottom:20px}
+#upcoming .b{background:#24120b;color:var(--white)}
+#about{background:#17332f}
 .bio{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,6vw,84px);padding-block:40px 80px}
 .bio p{font-size:20px}
-footer{background:var(--earth);padding-block:44px;font-size:16px}
+footer{background:#0d211e;padding-block:44px;font-size:16px}
 footer .in{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
 footer img{width:230px;filter:invert(1)}footer p{margin:0}
 @media(max-width:760px){
 .art{position:relative;width:100%;height:auto;aspect-ratio:1/.95;-webkit-mask:linear-gradient(#0000,#000 10%,#000 78%,#0000);mask:linear-gradient(#0000,#000 10%,#000 78%,#0000)}
 .hero{min-height:0;padding-block:0 50px}
 nav{gap:0 20px}nav a:first-child{width:100%}
-.book,.bio,.quotes{grid-template-columns:minmax(0,1fr)}.book{padding-block:50px}.book img{width:min(74%,300px)}#persian .book{padding-bottom:110px}}
+.book,.bio,.next,.tales,.quotes{grid-template-columns:minmax(0,1fr)}.book{padding-block:50px}.book img{width:min(74%,300px)}#persian .book{padding-bottom:110px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header>
-<nav class="in" aria-label="Main"><a href="#top" id="top">Hyrum W. Hawks</a><a href="#persian">Books</a><a href="#reviews">Reviews</a><a href="#about">About</a></nav>
+<nav class="in" aria-label="Main"><a href="#top" id="top">Hyrum W. Hawks</a><a href="#persian">Books</a><a href="#upcoming">Upcoming</a><a href="#stories">Stories</a><a href="#reviews">Reviews</a><a href="#about">About</a></nav>
 <img class="art" src="images/astronaut.jpg" alt="Astronaut trailing an Iranian lion-and-sun flag, riding a rocket and roping a burning asteroid shaped like a bearded face" width="1400" height="1355">
 <div class="in hero"><h1>Hyrum W. Hawks</h1><p>Author, engineer, inventor. His hobby (obsession) is creating delusions, which you should totally read.</p><div class="btns"><a class="b" href="#persian">See the books</a></div></div>
 </header>
@@ -80,6 +86,20 @@ nav{gap:0 20px}nav a:first-child{width:100%}
 <blockquote><p>Hawks has created a masterpiece that is not just a book, but a gateway to a world where every turn of the page brings a new adventure. Whether you’re a fan of high-stakes magic, nuanced characters, or grand tales of heroism and courage, this book has it all.</p><cite>Author Jennifer Carr</cite></blockquote>
 </div></div>
 <svg class="land" viewBox="0 0 1440 340" preserveAspectRatio="none" aria-hidden="true"><path fill="#a9b9a4" d="M0 150C180 90 300 130 430 110S700 40 860 90s300 60 580-10V340H0z"/><path fill="#c79a68" d="M0 200c120-20 190-90 260-90h120c30 0 40 70 90 80 180 30 330 0 470-20 40-6 50-70 90-70h150c40 0 50 80 110 90l150 10V340H0z"/><path fill="#8c5533" d="M260 110h120c30 0 40 70 90 80-70 10-90-20-120-24-40-6-40-50-90-56zM1030 100h150c40 0 50 80 110 90-90 6-120-16-150-26-46-14-50-58-110-64z"/><path fill="#d9a55c" d="M0 250c260-70 480 20 720-10s440-60 720 10v90H0z"/></svg>
+</section>
+<section id="upcoming"><div class="in next">
+<div><p class="lead">Upcoming series</p><h2>In the Potter’s Hand</h2>
+<p>For millennia, the words of Enoch were spoken as mystery, as mockery, and as myth. Generations of devout sought for him or sought to prevent his return. But when a key to Enoch’s return is found, galactic forces move to consolidate power. Yet no one supposed a retired cowboy and artist in the wilds of Wyoming, Earth, would be the one to unlock the way.</p></div>
+<div><p class="lead">Book 1</p><h3>Disobedient Clay</h3>
+<p>Retirement was supposed to mean time for his art and a bit of solitude on Jeb, his trusty horse, but Don found himself scratching his head at why the visions in his mind would no longer come out in the clay on the table. When the generational curse of ‘dementia’ was uttered, he retreated into solitude in the mountains. But his family, friends, and otherworldly forces wouldn’t leave him to his solitude.</p>
+<p>As galactic forces collided over his farm in Star Valley, Wyoming, Don could find no way to protect those he loved save to take up his rifle, hop in the saddle, and head out into the mountains to deal with forces seeking to help or prevent the return of Enoch. Ancient rites, powerful cults, and the very freedom of humanity seem to be in the balance as he and his eldest granddaughter set out into the wilds.</p>
+<p>But can Don handle the pressures of such titanic conflict when his own mind seeks to betray him?</p></div></div>
+<div class="in" id="stories"><h2>Short stories</h2><p>In the yearly anthology Rising Wonder, edited by Robert Zangari. A new story is coming in Volume 5.</p><div class="tales">
+<div><h3>The Thespian Demon of the Abyss</h3><p>Rising Wonder, Volume 2: Demons, Devils, &amp; Dark Gods</p><a class="b" href="https://www.amazon.com/dp/B0F1ZWGVVZ">Buy on Amazon</a></div>
+<div><h3>The Fleet and the Dragon Horde</h3><p>Rising Wonder, Volume 3: Portals &amp; Gateways to Other Realms</p><a class="b" href="https://www.amazon.com/Rising-Wonder-Portals-Gateways-Realms-ebook/dp/B0GT16G55F">Buy on Amazon</a></div>
+<div><h3>Wizard Forgotten</h3><p>Rising Wonder, Volume 4: Knights, Champions, &amp; Heroes. Coming March 16, 2027.</p><a class="b" href="https://www.barnesandnoble.com/w/rising-wonder-robert-zangari/1151118128">Preorder at Barnes &amp; Noble</a></div>
+</div></div>
+<svg class="land" viewBox="0 0 1440 340" preserveAspectRatio="none" aria-hidden="true"><path fill="#b9774a" d="M0 190L130 110 210 150 340 40 420 120 500 80 640 180 780 60 860 130 960 20 1080 140 1180 90 1300 170 1440 100V340H0z"/><path fill="#f3dfb8" d="M340 40l46 46-28 4-14 22-22-18-30 8zM960 20l52 52-30 2-18 28-24-20-38 14zM780 60l34 32-26 4-16 16-24-12z"/><path fill="#6e4a3a" d="M0 250L160 170 300 230 460 160 620 240 800 170 980 235 1140 175 1300 240 1440 190V340H0z"/><path fill="#17332f" d="M0 290C200 230 360 300 560 270S900 240 1080 275s260 0 360-15v80H0z"/></svg>
 </section>
 <section id="about"><div class="in bio"><h2>About Hyrum</h2><div>
 <p>Hyrum W. Hawks is a big nerd. At least, that’s what he was told for many years. While he still wears that title with pride, he now sees himself as a child of God first, nerd perhaps eighth. He’s married with seven children and a growing array of cacti on his desk.</p>
